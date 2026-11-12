@@ -31,8 +31,9 @@ Preview: https://innerboardsuite.vercel.app/ (the branch deploy). Production: ht
 
 Every page has its own title and description, a canonical URL, Open Graph and Twitter card tags with
 `public/og-image.png` (1200 x 630, the wordmark and the hero line on the navy; its URL is built from the deploy's own
-host, so a texted link shows it), and the InnerBoard mark (the round OS badge, as on the IOS site and the old innerboardos.com) as favicon and home
-screen icon (`public/brand/`; the client, November 12).
+host, so a texted link shows it), and the InnerBoard logo (the client's file, `brief/brand/InnerBoard_logo.jpg`: the gold rings with INNERBOARD) as
+favicon and home screen icon (`public/brand/`; November 12). At 32 and 48 px its strokes are drawn a hair heavier so
+the thin rings and letters still read in a browser tab.
 
 ## Where things are
 
